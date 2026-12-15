@@ -10,7 +10,7 @@ Strategy (three sleeves sharing the five position slots, in priority order):
 
 1. Organic runners: a coin at least 200 slots old whose real SOL reserve has
    reached 60 SOL with 50+ distinct buyers and non-negative recent flow.
-   Stake 0.2 SOL, take profit +50%, stop -30%, trailing stop after +25%,
+   Stake 0.2 SOL, take profit +50%, stop -25%, trailing stop after +25%,
    time stop 300 slots.
 2. Early selective: a coin within 6 slots of creation, price at most 1.2x its
    creation price (downside is bounded near the creation price because the
@@ -52,7 +52,7 @@ ORG_RQ = 60 * LAMPORTS
 ORG_AGE_MIN = 200
 ORG_BUYERS = 50
 ORG_STAKE = 200_000_000
-ORG_TP, ORG_SL, ORG_HOLD = 0.5, 0.3, 300
+ORG_TP, ORG_SL, ORG_HOLD = 0.5, 0.25, 300
 ORG_TRAIL_ARM, TRAIL = 0.25, 0.3
 
 EARLY_AGE_MAX = 6
