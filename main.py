@@ -18,7 +18,7 @@ Strategy (three sleeves sharing the five position slots, in priority order):
    at most 30% of the buy volume so far. Stake is the per-reply cap
    (1% of real reserve), take profit +25%, stop -8%, time stop 5 slots.
 3. Filler round trips: tiny 0.02 SOL flips on young coins with at least
-   2 SOL of real reserve, only until 45 distinct coins have been traded, so
+   2 SOL of real reserve, only until 50 distinct coins have been traded, so
    the distinct-mints guardrail (20 coins, 0.01 SOL round trips) is met with
    margin even in a quiet window.
 
@@ -45,7 +45,7 @@ LAMPORTS = makefun_bot.LAMPORTS_PER_SOL
 MIN_BUY = 10_000_000  # 0.01 SOL: the guardrail round-trip minimum
 BUY_SLIPPAGE_BPS = 2000
 SELL_SLIPPAGE_BPS = 4000
-TARGET_COINS = 45
+TARGET_COINS = 50
 
 # Sleeve parameters.
 ORG_RQ = 60 * LAMPORTS
